@@ -1,9 +1,9 @@
 - 👋 Hi, I’m @Rushik-Ch
-- 👀 I’m interested in astrology
-- 🌱 I’m currently learning data structures
+- 👀 I’m interested in Technology
+- 🌱 I’m currently learning data science
 - 💞️ I’m looking to collaborate with companies providing internships and oppurtunities  ...
-- 📫 How to reach me--- 9032643478-wastapp
-- 😄 Pronouns: ...
+- 📫 How to reach me--- +91 9032643478-wastapp
+- 😄 Pronouns: He/Him
 - ⚡ Fun fact: ...chicken came before egg
 
 <!---
